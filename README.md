@@ -70,19 +70,19 @@ The simulation predicts a horizontally elongated near-field emission pattern and
 
 Two-dimensional spatial intensity distribution at the emitting facet of the proposed laser.
 
-![Near-Field Emission](figures/Near_Field_3um.png)
+![Near-Field Emission](figures/fig1.png)
 
 ### Horizontal and Vertical Far-Field Divergence
 
 Comparison of the normalized angular intensity distributions along the horizontal and vertical directions.
 
-![Far-Field Comparison](figures/Far_Field_Comparison_3um.png)
+![Far-Field Comparison](figures/fig4.png)
 
 ### Two-Dimensional Far-Field Emission
 
 Angular intensity distribution illustrating the asymmetric emission characteristics of the proposed semiconductor laser.
 
-![Far-Field Emission](figures/Far_Field_3um.png)
+![Far-Field Emission](figures/fig2.png)
 
 ## Software and Dependencies
 
