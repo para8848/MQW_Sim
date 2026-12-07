@@ -70,7 +70,7 @@ The simulation predicts a horizontally elongated near-field emission pattern and
 
 Two-dimensional spatial intensity distribution at the emitting facet of the proposed laser.
 
-![Near-Field Emission](figures/fig1.png)
+![Near-Field Emission](figures/fig3.png)
 
 ### Horizontal and Vertical Far-Field Divergence
 
